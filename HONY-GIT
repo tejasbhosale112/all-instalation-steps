@@ -1,0 +1,27 @@
+HONYPOT
+cd pentbox-1.8
+./pentbox.rb
+2,3,1 ip 127.0.0.1 
+2,3,2 port 18  y
+n ip 127.0.0.1:18
+
+GIT HUB COMMANDS
+in git bash 
+git init
+git clone paste url
+in second file create 2 txt file
+right click on second folder and open with git bash
+enter the all commands
+ls
+git branch 
+git branch --a
+git branch --r
+git log --all
+git log --graph
+git status
+git add t1.txt
+git pull
+git status --egnored
+git checkout
+git commit -m t1.txt
+git branch -main --delete
